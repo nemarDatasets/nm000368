@@ -51,7 +51,7 @@
   "SourceDatasets": [
     {
       "URL": "https://dandiarchive.org/dandiset/000673/0.250122.0110",
-      "DOI": "doi:10.48324/dandi.000673/0.250122.0110",
+      "DOI": "10.48324/dandi.000673/0.250122.0110",
       "Version": "0.250122.0110"
     }
   ],
