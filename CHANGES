@@ -1,3 +1,17 @@
+1.0.3 2026-12-30
+  - events.tsv (43 files): the placeholder 0 in the unused picture slots of the 3003 load-1 trials
+    (PicIDs_Encoding2/3, timestamps_Encoding2/3 and their _end columns) is written n/a; events.json column
+    descriptions say so.
+  - README: added paragraphs explain the n/a slots and the vmPFC
+    hemisphere caveat (location label vs sign of x).
+  - code/fix-20261030_load1_padding_na.py: the conversion script.
+  - Document the 6,006 stimulus_presentation rows with stimulus_index 0 (2 per load-1 trial, filling the unused
+    picture slots): new README section and stimulus_index description in events.json; rows unchanged. Receipt:
+    code/receipts/2026-11-02_stimulus-index-zero.md/.py.
+  - participants.tsv, participants.json and README: columns and passages that linked participants to other records removed.
+    All other columns unchanged.
+  - This version combines pull requests 3 and 4.
+
 1.0.2 2026-10-16
   - Restore the descriptive dataset Name recorded in the v1.0.0 history. Update generated metadata title and source hash.
 
