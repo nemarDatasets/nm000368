@@ -25,14 +25,9 @@ This dataset is an iEEG-BIDS representation of the LFP released by the authors i
 Please cite both. Example analysis code: https://github.com/rutishauserlab/SBCAT-release-NWB.
 Related release: DANDI 000469 (Kyzar et al., Sternberg task, single-neuron spike times only, no continuous
 signal) comes from the same lab and task; its subject labels were not cross-checked here.
-Same participants in other releases: the NWB file identifiers carry the lab patient code (e.g. P62CS, P101TWH,
-P1802JHU; column lab_patient_code of participants.tsv; the suffix appears to name the site: CS Cedars-Sinai, TWH
-Toronto Western, JHU Johns Hopkins). Where the same code appears in another public release with the same age and
-sex, participants.tsv names that subject (column same_participant_in): 9 participants were also recorded in the
-cognitive-boundary task of DANDI 000940 (Zheng et al. 2024; NEMAR nm000367) and 5 (P55CS, P56CS, P58CS, P60CS,
-P62CS) in the movie-watching study DANDI 000623 (NEMAR nm000357). These are different tasks and recordings, not
-duplicates. One code (P116TWH here, TWH116 in DANDI 000940) has a different age and sex in the two releases and is
-not linked.
+Same participants in other releases: some participants also took part in other public studies of the same group, among
+them the cognitive-boundary task of DANDI 000940 (Zheng et al. 2024; NEMAR nm000367) and the movie-watching study
+DANDI 000623 (NEMAR nm000357). These are different tasks and recordings, not duplicates.
 
 Ethics
 ------
@@ -81,8 +76,7 @@ wire per channel is not given. Channel type: BIDS has no microwire channel type;
 and each channel is described as a microwire in channels.tsv.
 Institution: every NWB file states general/institution = "Cedars-Sinai Medical Center", although the article
 reports recordings at three institutions; the release gives no explicit per-patient site. The
-recording_institution column and InstitutionName repeat the NWB value; the lab patient code suffix (CS, TWH,
-JHU) in participants.tsv suggests the site.
+recording_institution column and InstitutionName repeat the NWB value.
 
 Events
 ------
@@ -128,21 +122,17 @@ Cohort (Daume et al. 2024, Methods and Supplementary Table S5): 36 patients (44 
 age 40.47 +/- 13.76 years) with Behnke-Fried hybrid electrodes (AdTech) implanted for intracranial seizure
 monitoring and evaluation for surgical treatment of drug-resistant epilepsy, at Cedars-Sinai Medical Center,
 Toronto Western Hospital and Johns Hopkins Hospital. Recording years (NWB, year only): 2018-2022.
-sub-20 (lab code P088TWH) is not included: its only NWB file has spike-sorted units but no LFP series
-(acquisition/LFPs absent), so 35 of the 36 DANDI participants are present (Table S5: P88T, male, 26, right
-mesial temporal onset).
+sub-20 is not included: its only NWB file has spike-sorted units but no LFP series
+(acquisition/LFPs absent), so 35 of the 36 DANDI participants are present.
 
 participants.tsv columns:
   age, sex, species, recording_institution, dandi_subject_id   NWB general/subject and general/institution.
-  lab_patient_code, same_participant_in                         NWB file identifier; links to other releases.
   seizure_onset_zone                                            Daume et al. 2024 Supplementary Table S5, verbatim.
-  paper_session_labels, n_sessions                              Table S5 row labels of the participant's sessions
-                                                                (first = ses-1, _2 = ses-2, _3 = ses-3).
+  n_sessions                                                    number of sessions in this release (as in Table S5).
   diagnosis, implant_type                                       cohort-level facts from the article Methods.
   recording_year                                                year of NWB session_start_time (as scans.tsv).
   lfp_regions, lfp_hemispheres                                  derived from channels.tsv of this release.
-Mapping proof: Table S5 names rows by lab code (P55cs, P101T, P1802jh, ...). For all 35 participants the code,
-age, sex and number of sessions agree, and for every one of the 43 sessions the number of LFP channels per area
+Comparison with Table S5: for all 35 participants age, sex and number of sessions agree, and for every one of the 43 sessions the number of LFP channels per area
 (hippocampus, amygdala, pre-SMA, dACC, vmPFC) in this release equals Table S5's number of clean micro-LFP
 channels per area. Table S5 also gives neuron counts per session and area (not copied here).
 Handedness, epilepsy duration/onset age, etiology and medication are not reported by the sources (n/a).
@@ -174,9 +164,6 @@ Known caveats
 - Whether the article's 60/120 Hz band-stop was applied to the released series is not stated; the reference
   wire per channel is not given (see Signal).
 - The stimulus pictures are not distributed (copyright; see Contents).
-- One code (P116TWH here, TWH116 in DANDI 000940) has a different age and sex in the two releases and is not
-  linked; DANDI 000940 states 2018 for all its files, including patients whose Sternberg sessions here are dated
-  2019 or 2020.
 
 How to load
 -----------
