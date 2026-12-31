@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Sternberg working memory: human microwire LFP from medial temporal and medial frontal lobe (Daume et al. 2024, DANDI 000673)",
-  "description": "Microwire local field potentials (LFP) from Behnke-Fried hybrid depth electrodes in 35 patients with drug-resistant epilepsy, recorded during a Sternberg working-memory task with picture stimuli (load 1 or 3). Recording sites include hippocampus, amygdala, dorsal anterior cingulate cortex, pre-supplementary motor area and ventromedial prefrontal cortex. The dataset is an iEEG-BIDS conversion of the NWB release on DANDI (000673) accompanying a study of phase-amplitude coupling in working memory control.",
-  "methods_description": "Microwire LFPs were recorded broadband at 30-32 kHz at three clinical sites. The authors removed spike waveforms by interpolation, applied a 175 Hz zero-phase low-pass filter and downsampled to 400 Hz. The BIDS conversion wrote the LFP series to BrainVision float32 microvolts without filtering, resampling, re-referencing or channel removal. Trials, TTL markers and picture presentations were mapped to events.",
+  "description": "This dataset provides microwire local field potentials (LFP) recorded from Behnke-Fried hybrid depth electrodes in 35 patients with drug-resistant epilepsy during a Sternberg working-memory task with pictures (load 1 or 3). Recordings cover the hippocampus, amygdala, dorsal anterior cingulate cortex, pre-supplementary motor area and ventromedial prefrontal cortex. It is an iEEG-BIDS representation of the DANDI 000673 release accompanying a study of phase-amplitude coupling in human working memory, with signal values unchanged from the source.",
+  "methods_description": "Microwire LFPs were recorded at 30-32 kHz at three institutions (Cedars-Sinai, Toronto Western, Johns Hopkins). The authors removed spike waveforms by interpolation, applied a 175 Hz zero-phase low-pass filter and downsampled to 400 Hz. The NWB LFP series were converted to BrainVision float32 microvolts without further filtering or re-referencing, and trials, TTL markers and picture presentations were mapped to events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -175,11 +175,11 @@
       "award_title": "Postdoctoral fellowship (J.D.)"
     },
     {
-      "funder_name": "BRAIN Initiative / National Institute of Neurological Disorders and Stroke",
+      "funder_name": "National Institute of Neurological Disorders and Stroke",
       "award_number": "U01NS103792"
     },
     {
-      "funder_name": "BRAIN Initiative / National Institute of Neurological Disorders and Stroke",
+      "funder_name": "National Institute of Neurological Disorders and Stroke",
       "award_number": "U01NS117839"
     },
     {
@@ -200,11 +200,11 @@
     ".html",
     ".json",
     ".md",
+    ".py",
     ".tsv",
     ".vhdr",
     ".vmrk",
-    ".yaml",
-    ".yml"
+    ".yaml"
   ],
-  "source_hash": "a248b94a5c822e313b9a9d65753f1ff58e070026c769c58736a5f07809288f71"
+  "source_hash": "db04059e1cab06cef2822d47e3e24ace811cd7f6c921b1fc248a8f8ce7605299"
 }
